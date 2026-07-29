@@ -57,7 +57,7 @@ export default function HomeView({ onExplore }: HomeViewProps) {
           </div>
           <div className="space-y-1">
             <span className="text-[9px] text-[#9A7D3C] font-extrabold uppercase tracking-widest block font-sans">CIVIC IMPACT</span>
-            <h4 className="font-serif text-sm font-bold text-[#1C1917] leading-tight">10k+ Registered Hours</h4>
+            <h4 className="font-serif text-sm font-bold text-[#1C1917] leading-tight">2k+ Registered Hours</h4>
             <p className="text-[11px] text-[#1C1917]/70 font-light leading-relaxed font-sans">
               Our team contributes thousands of hours of service to local community and secondary schools.
             </p>

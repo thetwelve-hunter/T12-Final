@@ -401,7 +401,7 @@ export default function Charter() {
               <span className="text-[10px] tracking-wider text-[#1C1917]/60 uppercase font-bold">Hands-On Development</span>
             </div>
             <div>
-              <span className="block text-2xl font-serif text-[#9A7D3C] font-bold">10k+</span>
+              <span className="block text-2xl font-serif text-[#9A7D3C] font-bold">2k+</span>
               <span className="text-[10px] tracking-wider text-[#1C1917]/60 uppercase font-bold">Service Hours Contributed</span>
             </div>
           </div>
