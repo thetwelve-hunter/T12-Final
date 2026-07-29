@@ -645,10 +645,10 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                     OUR ULTIMATE CALLING
                   </span>
                   <h2 className="font-serif text-2xl md:text-4xl font-bold tracking-tight text-white leading-tight">
-                    The Mission of The Twelve
+                    The Mission of  The Twelve
                   </h2>
                   <p className="text-stone-300 text-xs md:text-sm font-light leading-relaxed">
-                    As a <strong className="font-serif text-white">Year of Your Life program</strong>, our mission is to help showing the lost who Jesus is and His love for His children. We believe that we have all been called to go out into all nations and spread the light of Jesus Christ. Our mission is to make a statement that Jesus Christ is King and that all who call on His name, will be saved.
+                    As a <strong className="font-serif text-white">year of your life program</strong>, our mission is to help showing the lost who Jesus is and His love for His children. We believe that we have all been called to go out into all nations and spread the light of Jesus Christ. Our mission is to make a statement that Jesus Christ is King and that all who call on His name, will be saved.
                   </p>
                   <p className="text-stone-300 text-xs md:text-sm font-light leading-relaxed">
                     The mission of The Twelve is not only to impact the lives of others but to <strong className="font-serif text-white">impact the team as well</strong>. Just as the twelve disciples who walked alongside Jesus made an impact and changed the world, Jesus first changed theirs. We create a space where the team can grow spiritually, discover their calling, learn, and experience new things.
