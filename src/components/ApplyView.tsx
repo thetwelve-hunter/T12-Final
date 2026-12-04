@@ -836,7 +836,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                         <tr className="hover:bg-amber-50/20 transition-colors">
                           <td className="p-4 text-center font-mono font-bold">5</td>
                           <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">America Mission Trip (Optional 2 months)</p>
+                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">International Mission Trip (Optional 2 months)</p>
                             <p className="text-[10px] text-stone-500 font-light">Full additional contribution required to cover global mission costs.</p>
                           </td>
                           <td className="p-4 font-mono text-[10px] text-stone-600">Additional once off</td>
@@ -845,7 +845,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                         <tr className="hover:bg-amber-50/20 transition-colors">
                           <td className="p-4 text-center font-mono font-bold bg-[#FAF7EF]/20">6</td>
                           <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">America Mission Trip (Monthly Split)</p>
+                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">International Mission Trip (Monthly Split)</p>
                             <p className="text-[10px] text-stone-500 font-light">Over 2-month phase contributions.</p>
                           </td>
                           <td className="p-4 font-mono text-[10px] text-stone-600">Billed over 2 mos</td>
