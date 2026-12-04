@@ -99,6 +99,17 @@ const PAST_EVENTS: PastEvent[] = [
     duration: '00:06'
   },
   {
+    id: 'past-kwanyuswa-outreach-2026',
+    title: 'KwaNyuswa Church Outreach',
+    date: '2026',
+    category: 'Community Outreach',
+    location: 'KwaNyuswa, KwaZulu-Natal, South Africa',
+    description: 'The Twelve joined a local church in KwaNyuswa for a Sunday outreach, sharing in a joyful time of worship and fellowship with the congregation.',
+    mediaType: 'video',
+    mediaUrl: '/assets/KwaNyuswa%20Church%20Outreach%20(1).mp4',
+    duration: '00:41'
+  },
+  {
     id: 'past-team-building-2026',
     title: 'Team Building Morning',
     date: 'May 21, 2026',
