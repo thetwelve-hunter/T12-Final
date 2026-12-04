@@ -249,7 +249,7 @@ export default function Navbar({ currentTab, onSelectTab, onRestart }: NavbarPro
                 </button>
 
                 <p className="text-[9px] text-center text-white/30 uppercase font-mono tracking-wider">
-                  Established 2012 • South Africa
+                  South Africa
                 </p>
               </div>
 
