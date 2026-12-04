@@ -227,7 +227,7 @@ export default function Portal({ onEnter }: PortalProps) {
               Premier Youth Discipleship Program
             </div>
             <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#9A7D3C]/10 border border-[#9A7D3C]/30 text-[#9A7D3C] text-[9px] font-mono font-black uppercase tracking-widest">
-              <span>📅 Applications open until 1st November</span>
+              <span>📅 Applications for 2027 are ongoing – contact David to find out more</span>
             </div>
           </motion.div>
           
