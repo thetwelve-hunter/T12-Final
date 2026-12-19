@@ -494,7 +494,7 @@ export default function PartnerView() {
                   </div>
                 </div>
                 <div className="px-3 py-1 rounded-full bg-stone-900 text-[#FAF7EF] text-[8.5px] font-mono font-bold uppercase tracking-wider">
-                  The 2026 Team
+                  The 2027 Team
                 </div>
               </div>
 
