@@ -135,7 +135,7 @@ export default function ContactView() {
                 📅 APPLICATIONS WINDOW
               </span>
               <p className="text-[11px] text-[#1C1917]/70 leading-normal font-light">
-                Applications for 2027 are <strong>ONGOING</strong> – contact David to find out more.
+                Applications for 2028 and 2029 are <strong>OPEN</strong> – contact David to find out more.
               </p>
             </div>
 
