@@ -50,7 +50,7 @@ export default function Navbar({ currentTab, onSelectTab, onRestart }: NavbarPro
     { 
       id: 'apply', 
       label: 'Apply', 
-      description: 'Team Application, daily routine handbook, cost structure review, and manuals catalog', 
+      description: 'Team Application, daily routine handbook, and manuals catalog', 
       icon: ClipboardList, 
       tag: 'Section V' 
     },

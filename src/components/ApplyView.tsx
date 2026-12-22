@@ -547,7 +547,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
         </p>
 
         {/* Printable resources download drawer immediately visible at top for high availability */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-4">
+        <div className="grid grid-cols-1 gap-3.5 pt-4 max-w-md mx-auto">
           <a
             href="/Application_Form_Printable.pdf"
             download="Application_Form_Printable.pdf"
@@ -560,23 +560,6 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
               <div>
                 <p className="text-[10px] font-mono font-black text-white uppercase tracking-wider">Printable Application PDF</p>
                 <p className="text-[9px] text-stone-400 font-light font-sans">Full 10-page enrollment manual</p>
-              </div>
-            </div>
-            <Download className="w-4 h-4 text-stone-400 group-hover:text-white transition-colors" />
-          </a>
-
-          <a
-            href="/Costs Booklet.pdf"
-            download="Costs Booklet.pdf"
-            className="flex items-center justify-between p-3.5 bg-stone-900 text-stone-100 hover:text-white rounded-xl border border-stone-800 hover:border-[#9A7D3C] shadow-lg hover:shadow-[#9A7D3C]/10 transition-all group shrink-0"
-          >
-            <div className="flex items-center space-x-3 text-left">
-              <div className="p-2 bg-stone-850 rounded-lg group-hover:bg-[#9A7D3C]/10 transition-colors">
-                <Coins className="w-4 h-4 text-[#9A7D3C]" />
-              </div>
-              <div>
-                <p className="text-[10px] font-mono font-black text-white uppercase tracking-wider">Costs Booklet PDF</p>
-                <p className="text-[9px] text-stone-400 font-light font-sans font-sans">Official payment schedule & policies</p>
               </div>
             </div>
             <Download className="w-4 h-4 text-stone-400 group-hover:text-white transition-colors" />
@@ -781,78 +764,34 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
               {/* Payment Details Table layout */}
               <div className="space-y-4">
                 <div className="space-y-1">
-                  <h3 className="font-serif text-xl md:text-2xl font-black text-[#1C1917] uppercase tracking-tight">Payment Details & Packages</h3>
-                  <p className="text-xs text-[#1C1917]/60 font-light">All pricing plans and additional mission contributions for the 12-month program mapped cleanly.</p>
+                  <h3 className="font-serif text-xl md:text-2xl font-black text-[#1C1917] uppercase tracking-tight">Program Cost</h3>
+                  <p className="text-xs text-[#1C1917]/60 font-light">The cost covers the full 12-month program.</p>
                 </div>
 
-                <div className="border border-[#EADCC2] rounded-3xl overflow-hidden bg-white shadow-sm">
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-left text-xs border-collapse">
-                      <thead>
-                        <tr className="bg-[#FAF7EF] border-b border-[#EADCC2]/80 text-[#1C1917] font-serif uppercase tracking-widest font-black text-[10px]">
-                          <th className="p-4 w-16 text-center">Option</th>
-                          <th className="p-4">Description</th>
-                          <th className="p-4 w-44">Frequecy / Option Details</th>
-                          <th className="p-4 w-32 text-right">Amount</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-stone-100">
-                        <tr className="hover:bg-[#FAF7EF]/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold bg-[#FAF7EF]/20">1</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#9A7D3C] uppercase text-[10.5px]">Program WITH Accommodation</p>
-                            <p className="text-[10px] text-stone-500 font-light">12 Months complete discipleship including fully serviced lodging (excludes holiday phases) & dinner. (Full upfront payment receives a 5% discount = <strong>R85,500</strong>).</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-[#9A7D3C] font-bold">Once off payment</td>
-                          <td className="p-4 text-right font-mono font-bold text-base text-[#9A7D3C]">R90 000</td>
-                        </tr>
-                        <tr className="hover:bg-amber-50/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold">2</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917] uppercase text-[10.5px]">Standard Program (no accommodation)</p>
-                            <p className="text-[10px] text-stone-500 font-light">12 Months discipleship structure including academic theological modules & local transport.</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-stone-600">Once off payment</td>
-                          <td className="p-4 text-right font-mono font-bold text-base text-[#1C1917]">R54 000</td>
-                        </tr>
-                        <tr className="hover:bg-[#FAF7EF]/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold bg-[#FAF7EF]/20">3</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#9A7D3C] uppercase text-[10.5px]">Program WITH Accommodation (Monthly Plan)</p>
-                            <p className="text-[10px] text-stone-500 font-light">Equips lodging roster, ground transit, dinner and curriculum billed continuously.</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-[#9A7D3C] font-bold">Monthly invoice</td>
-                          <td className="p-4 text-right font-mono font-bold text-base text-[#9A7D3C]">R7 500 <span className="text-[9px] text-[#9A7D3C]">pm</span></td>
-                        </tr>
-                        <tr className="hover:bg-amber-50/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold">4</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917] uppercase text-[10.5px]">Standard Program (Monthly Plan)</p>
-                            <p className="text-[10px] text-stone-500 font-light">12-month program structured into monthly increments.</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-stone-600">Monthly invoice</td>
-                          <td className="p-4 text-right font-mono font-bold text-base text-[#1C1917]">R4 500 <span className="text-[9px] text-stone-500">pm</span></td>
-                        </tr>
-                        <tr className="hover:bg-amber-50/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold">5</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">International Mission Trip (Optional 2 months)</p>
-                            <p className="text-[10px] text-stone-500 font-light">Full additional contribution required to cover global mission costs.</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-stone-600">Additional once off</td>
-                          <td className="p-4 text-right font-mono font-semibold text-[#1C1917]">R5 000</td>
-                        </tr>
-                        <tr className="hover:bg-amber-50/20 transition-colors">
-                          <td className="p-4 text-center font-mono font-bold bg-[#FAF7EF]/20">6</td>
-                          <td className="p-4">
-                            <p className="font-serif font-black text-[#1C1917]/85 uppercase text-[10.5px]">International Mission Trip (Monthly Split)</p>
-                            <p className="text-[10px] text-stone-500 font-light">Over 2-month phase contributions.</p>
-                          </td>
-                          <td className="p-4 font-mono text-[10px] text-stone-600">Billed over 2 mos</td>
-                          <td className="p-4 text-right font-mono font-semibold text-[#1C1917]">R2 500 <span className="text-[9px] text-stone-500 font-light">pm</span></td>
-                        </tr>
-                      </tbody>
-                    </table>
+                <div className="bg-[#1C1917] border-2 border-[#9A7D3C]/35 rounded-[2.5rem] p-6 md:p-12 text-center space-y-5 shadow-2xl">
+                  <h4 className="font-serif text-2xl md:text-4xl font-bold tracking-tight text-white leading-tight">
+                    Contact us for the cost for the year
+                  </h4>
+                  <p className="text-stone-300 text-xs md:text-sm font-light leading-relaxed max-w-xl mx-auto">
+                    David will send you the cost for your year and answer any questions you or your parents have.
+                  </p>
+                  <div className="flex flex-col sm:flex-row justify-center gap-3">
+                    <a
+                      href="https://wa.me/27815411335?text=Hi%20David%2C%20please%20could%20you%20send%20me%20the%20cost%20for%20the%20year%20for%20The%20Twelve."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="py-3.5 px-6 rounded-xl bg-[#9A7D3C] hover:bg-[#7D642D] text-white text-xs font-serif tracking-widest uppercase font-bold transition-all inline-flex items-center justify-center gap-2"
+                    >
+                      <Phone className="w-4 h-4" />
+                      <span>WhatsApp David</span>
+                    </a>
+                    <a
+                      href="mailto:david@thetwelve.co.za?subject=Cost%20for%20the%20year"
+                      className="py-3.5 px-6 rounded-xl border border-[#9A7D3C]/60 text-[#FDF9F7] hover:bg-[#9A7D3C]/20 text-xs font-serif tracking-widest uppercase font-bold transition-all inline-flex items-center justify-center gap-2"
+                    >
+                      <Mail className="w-4 h-4" />
+                      <span>Email David</span>
+                    </a>
                   </div>
                 </div>
 
@@ -922,7 +861,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                   <div className="space-y-2">
                     <p>
                       <strong className="text-white font-mono uppercase tracking-wider text-[10px] block mb-1">⚠️ Late Payment Offense & Fine</strong>
-                      Late payments incur a penalty of <strong className="text-white">R200</strong>. Continued outstanding balances risk suspension. However, we walk in grace—if facing family emergency, contact David directly.
+                      Late payments incur a penalty. Continued outstanding balances risk suspension. However, we walk in grace—if facing family emergency, contact David directly.
                     </p>
                   </div>
                   <div className="space-y-2">
@@ -1642,7 +1581,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                             <div className="p-4 bg-[#FAF7EF] border border-[#EADCC2] rounded-2xl select-none text-stone-800 space-y-4">
                               <h5 className="font-serif font-black text-xs uppercase tracking-wide border-b pb-1">Covenant, Agreement & Indemnity</h5>
                               <p className="text-[10.5px] leading-relaxed font-light font-sans text-left">
-                                By signing, I declare that I stand capable and aligned to enter the Covenant under David&apos;s supervising authority. I pledge to pay the full program fees in accordance with the specified package (e.g. R90,000 accommodation or R54,000 standard, or monthly rates R7,500 / R4,500). I understand that the program cost is a one-off fee, and I remain obligated to pay the full amount if I withdraw or am removed from the program. I agree to avoid drinking/smoking/vaping and sexual sin, obey lights-out curfew split-ups (Mon-Thu: 10pm, Fri-Sun: 12am), and submit assignments punctually.
+                                By signing, I declare that I stand capable and aligned to enter the Covenant under David&apos;s supervising authority. I pledge to pay the full program fees in accordance with the specified package. I understand that the program cost is a one-off fee, and I remain obligated to pay the full amount if I withdraw or am removed from the program. I agree to avoid drinking/smoking/vaping and sexual sin, obey lights-out curfew split-ups (Mon-Thu: 10pm, Fri-Sun: 12am), and submit assignments punctually.
                               </p>
 
                               <label className="flex items-start gap-2 text-xs font-semibold cursor-pointer text-left block text-[#1C1917]">

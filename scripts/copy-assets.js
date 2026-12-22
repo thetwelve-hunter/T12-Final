@@ -61,7 +61,7 @@ if (fs.existsSync(srcAssets)) {
 }
 
 // Copy PDF documents from root to public
-const pdfs = ['Application_Form_Printable.pdf', 'Costs Booklet.pdf'];
+const pdfs = ['Application_Form_Printable.pdf'];
 for (const pdf of pdfs) {
   const srcPath = path.join(__dirname, pdf);
   if (fs.existsSync(srcPath)) {
