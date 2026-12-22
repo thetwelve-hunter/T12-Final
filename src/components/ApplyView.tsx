@@ -20,6 +20,9 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
   // Navigation within the Apply Portal
   const [activeConfigTab, setActiveConfigTab] = useState<'life' | 'cost' | 'form' | 'downloads'>('life');
 
+  // Which team the applicant is applying for
+  const [applyYear, setApplyYear] = useState<'2028' | '2029'>('2028');
+
   // Application Form Steps
   const [formStep, setFormStep] = useState<number>(1);
   const [submitted, setSubmitted] = useState<boolean>(false);
@@ -472,7 +475,8 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
     fData.append('entry.1666876641', formData.qualificationObtained || "None");
 
     // Medical Details
-    fData.append('entry.153592161', formData.hearAboutUs);
+    // The Google Form has no "year" question, so the chosen year is recorded in front of this answer
+    fData.append('entry.153592161', `[Applying for ${applyYear}] ${formData.hearAboutUs}`);
     fData.append('entry.323413491', finalRateHealth);
     fData.append('entry.393031118', finalAllergies);
     fData.append('entry.1006579210', finalPhysicalLimitation);
@@ -536,14 +540,14 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
           <span className="text-[10px] font-mono text-[#9A7D3C] font-black uppercase tracking-widest">TEAM ENROLLMENT PROTOCOL</span>
         </div>
         <h1 className="font-serif text-3xl md:text-5xl font-black text-[#1C1917] tracking-tight">
-          Apply for the Next Team
+          Apply for 2028 or 2029
         </h1>
         <div className="bg-amber-500/10 border border-[#EADCC2] rounded-2xl px-5 py-3 text-[#9A7D3C] text-xs font-serif font-black uppercase tracking-wider max-w-xl mx-auto shadow-xs select-none">
-          ✨ Applications for 2027 are ongoing – contact David to find out more!
+          ✨ Applications for 2028 and 2029 are open – contact David to find out more!
         </div>
         <p className="text-xs md:text-sm text-[#1C1917]/70 leading-relaxed font-light">
           Commit one year of your life to absolute accountability, rigorous spiritual growth, 
-          and community service. Applications for 2027 are ongoing – contact David to find out more. Review policies, study the core schedules, and register below.
+          and community service. Choose your year below, review policies, study the core schedules, and register.
         </p>
 
         {/* Printable resources download drawer immediately visible at top for high availability */}
@@ -582,6 +586,35 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
             <Download className="w-4 h-4 text-stone-400 group-hover:text-white transition-colors" />
           </a>
         </div>
+      </div>
+
+      {/* Choose which team to apply for */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-4xl mx-auto">
+        {([
+          { year: '2028', note: 'Join The Twelve from January to December 2028.' },
+          { year: '2029', note: 'Plan ahead and join The Twelve from January to December 2029.' }
+        ] as const).map((intake) => (
+          <button
+            key={intake.year}
+            type="button"
+            onClick={() => {
+              setApplyYear(intake.year);
+              setActiveConfigTab('form');
+            }}
+            className={`p-6 rounded-[2rem] border text-center space-y-2 cursor-pointer transition-all ${
+              applyYear === intake.year
+                ? 'bg-[#1C1917] border-[#9A7D3C] text-white shadow-lg'
+                : 'bg-white border-[#E9D5B8] text-[#1C1917] hover:border-[#9A7D3C]/40'
+            }`}
+          >
+            <span className="text-[9px] text-[#9A7D3C] font-extrabold uppercase tracking-widest block">Applications open</span>
+            <span className="font-serif text-3xl font-black block">The Twelve {intake.year}</span>
+            <span className="text-xs font-light block opacity-80">{intake.note}</span>
+            <span className="text-[10px] text-[#9A7D3C] font-bold uppercase tracking-widest inline-flex items-center gap-1.5 pt-1">
+              Apply for {intake.year} <ArrowRight className="w-3.5 h-3.5" />
+            </span>
+          </button>
+        ))}
       </div>
 
       {/* Main Navigation Tab Ribbons */}
@@ -1067,7 +1100,7 @@ export default function ApplyView({ onSuccessSubmit }: ApplyViewProps) {
                       </h4>
                       <p className="text-[9px] sm:text-[10px] text-[#9A7D3C] font-mono font-bold uppercase tracking-widest mt-1">TEAM ENROLLMENT SHEET</p>
                       <div className="flex items-center space-x-1.5 mt-1.5 text-[9px] sm:text-[10px] text-amber-800 bg-amber-500/10 border border-amber-200/40 rounded-lg px-2.5 py-1 w-fit select-none font-sans font-bold">
-                        <span>📅 APPLICATIONS FOR 2027 ARE ONGOING – CONTACT DAVID TO FIND OUT MORE</span>
+                        <span>📅 APPLYING FOR {applyYear}</span>
                       </div>
                     </div>
 

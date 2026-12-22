@@ -34,7 +34,7 @@ export default function App() {
   const renderActiveTab = () => {
     switch (currentTab) {
       case 'home':
-        return <HomeView onExplore={handleEnterProgram} />;
+        return <HomeView onExplore={handleEnterProgram} onApply={() => handleSelectTab('apply')} />;
       case 'about':
         return <Charter />;
       case 'service':
@@ -46,7 +46,7 @@ export default function App() {
       case 'contact':
         return <ContactView />;
       default:
-        return <HomeView onExplore={handleEnterProgram} />;
+        return <HomeView onExplore={handleEnterProgram} onApply={() => handleSelectTab('apply')} />;
     }
   };
 

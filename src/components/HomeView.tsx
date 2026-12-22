@@ -7,15 +7,20 @@ import React from 'react';
 import Portal from './Portal';
 import CohortSection from './CohortSection';
 import { Sparkles, Trophy, Users, Shield } from 'lucide-react';
+import ApplicationsBanner from './ApplicationsBanner';
 
 interface HomeViewProps {
   onExplore: () => void;
+  onApply: () => void;
 }
 
-export default function HomeView({ onExplore }: HomeViewProps) {
+export default function HomeView({ onExplore, onApply }: HomeViewProps) {
   return (
     <div className="w-full flex flex-col space-y-16">
       
+      {/* Applications open for 2028 and 2029 */}
+      <ApplicationsBanner onApply={onApply} />
+
       {/* 1. Hero Portal Greeting */}
       <Portal onEnter={onExplore} />
 
