@@ -48,7 +48,7 @@ export default function CohortSection() {
   };
 
   return (
-    <div id="team-spotlight-section" className="space-y-12 py-16 border-t border-[#EADCC2]/40 bg-zinc-50/10">
+    <div id="team-spotlight-section" className="space-y-12 pb-16">
       
       {/* Section Header */}
       <div className="text-center space-y-4 max-w-2xl mx-auto px-4">
@@ -57,7 +57,7 @@ export default function CohortSection() {
           <span>The Sovereign Seed</span>
         </span>
         <h2 className="font-serif text-3xl md:text-5xl text-[#1C1917] tracking-tight leading-tight">
-          TEAM MEMBERS
+          THE 12 FOR 2027
         </h2>
         <p className="text-sm md:text-base text-[#1C1917]/70 font-light font-serif">
           Grounded young disciples walking out their calling under shared values, intentional study, and community service.

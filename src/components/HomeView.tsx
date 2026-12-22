@@ -5,7 +5,6 @@
 
 import React from 'react';
 import Portal from './Portal';
-import CohortSection from './CohortSection';
 import { Sparkles, Trophy, Users, Shield } from 'lucide-react';
 
 interface HomeViewProps {
@@ -65,9 +64,6 @@ export default function HomeView({ onExplore }: HomeViewProps) {
         </div>
 
       </div>
-
-      {/* 3. Interactive Team Members Spotlight Section */}
-      <CohortSection />
 
     </div>
   );
