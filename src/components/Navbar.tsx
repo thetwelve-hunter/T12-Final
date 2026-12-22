@@ -22,7 +22,7 @@ export default function Navbar({ currentTab, onSelectTab, onRestart }: NavbarPro
     { 
       id: 'home', 
       label: 'Home', 
-      description: 'The Welcome Portal, live highlights, and team member spotlight', 
+      description: 'The Welcome Portal and live highlights', 
       icon: Home, 
       tag: 'Section I' 
     },
@@ -34,32 +34,39 @@ export default function Navbar({ currentTab, onSelectTab, onRestart }: NavbarPro
       tag: 'Section II' 
     },
     { 
+      id: 'team', 
+      label: 'The 12 for 2027', 
+      description: 'Meet the 2027 team members', 
+      icon: Users, 
+      tag: 'Section III' 
+    },
+    { 
       id: 'service', 
       label: 'Events', 
       description: 'Interactive creative calendar showing upcoming open devotionals & physical timelines', 
       icon: Calendar, 
-      tag: 'Section III' 
+      tag: 'Section IV' 
     },
     { 
       id: 'partner', 
       label: 'Partner', 
       description: 'Sponsor dynamic regional missions trips & monthly team discipleship stipends', 
       icon: Heart, 
-      tag: 'Section IV' 
+      tag: 'Section V' 
     },
     { 
       id: 'apply', 
       label: 'Apply', 
       description: 'Team Application, daily routine handbook, cost structure review, and manuals catalog', 
       icon: ClipboardList, 
-      tag: 'Section V' 
+      tag: 'Section VI' 
     },
     { 
       id: 'contact', 
       label: 'Contact', 
       description: 'Emergency protocols, telephone listings, and our interactive message panel', 
       icon: Mail, 
-      tag: 'Section VI' 
+      tag: 'Section VII' 
     },
   ];
 

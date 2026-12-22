@@ -7,6 +7,7 @@ import React, { useState } from 'react';
 import HomeView from './components/HomeView';
 import Navbar from './components/Navbar';
 import Charter from './components/Charter';
+import CohortSection from './components/CohortSection';
 import EventsView from './components/EventsView';
 import ContactView from './components/ContactView';
 import PartnerView from './components/PartnerView';
@@ -37,6 +38,8 @@ export default function App() {
         return <HomeView onExplore={handleEnterProgram} />;
       case 'about':
         return <Charter />;
+      case 'team':
+        return <CohortSection />;
       case 'service':
         return <EventsView />;
       case 'partner':
